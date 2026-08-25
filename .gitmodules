@@ -1,0 +1,9 @@
+[submodule "bug-service"]
+	path = bug-service
+	url = https://github.com/shehan-anujaya/surefix-bug-service.git
+[submodule "run-service"]
+	path = run-service
+	url = https://github.com/shehan-anujaya/surefix-run-service.git
+[submodule "evidence-service"]
+	path = evidence-service
+	url = https://github.com/shehan-anujaya/surefix-evidence-service.git
